@@ -18,6 +18,7 @@ from django.conf import settings
 from django.contrib import admin
 from django.urls import include, path
 from catalog.api import api
+from config.session_views import session_demo
 
 urlpatterns = [
     # Django Admin
@@ -33,6 +34,8 @@ if settings.DEBUG:
 urlpatterns = [
    path("admin/", admin.site.urls),
    path("api/", api.urls),
+   path("session-demo/", session_demo),
+   
 ]
 if settings.DEBUG:
    urlpatterns += [

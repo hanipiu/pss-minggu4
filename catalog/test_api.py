@@ -72,7 +72,3 @@ class CourseAPITest(TestCase):
         self.assertFalse(
             Course.objects.filter(id=self.course.id).exists()
         )
-
-docker compose exec app python manage.py check
-docker compose exec app python manage.py test catalog.test_api
-docker compose exec app python manage.py test
